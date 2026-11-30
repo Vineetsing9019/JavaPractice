@@ -136,3 +136,4 @@ Core Java practice from my course: basics, arrays, OOP (inheritance, abstraction
 | 2026-11-30 | [ReverseNumber.java](daily/2026-11-30/CoreJava/src/Day4/ReverseNumber.java) | Learning core java (day 4): reverse a number |
 | 2026-11-30 | [ReverseNumber2.java](daily/2026-11-30/CoreJava/src/Day4/ReverseNumber2.java) | Learning core java (day 4): reverse a number |
 | 2026-11-30 | [SumOfDigit.java](daily/2026-11-30/CoreJava/src/Day4/SumOfDigit.java) | Learning core java (day 4): sum of digits |
+| 2026-11-30 | [SumOfDigits2.java](daily/2026-11-30/CoreJava/src/Day4/SumOfDigits2.java) | Learning core java (day 4): digit programs |
