@@ -134,3 +134,4 @@ Core Java practice from my course: basics, arrays, OOP (inheritance, abstraction
 | 2026-11-28 | [LogicalOperators.java](daily/2026-11-28/CoreJava/src/Day3/LogicalOperators.java) | Learning core java (day 3) |
 | 2026-11-28 | [TernaryOperator.java](daily/2026-11-28/CoreJava/src/Day3/TernaryOperator.java) | Learning core java (day 3) |
 | 2026-11-30 | [ReverseNumber.java](daily/2026-11-30/CoreJava/src/Day4/ReverseNumber.java) | Learning core java (day 4): reverse a number |
+| 2026-11-30 | [ReverseNumber2.java](daily/2026-11-30/CoreJava/src/Day4/ReverseNumber2.java) | Learning core java (day 4): reverse a number |
