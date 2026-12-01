@@ -138,3 +138,4 @@ Core Java practice from my course: basics, arrays, OOP (inheritance, abstraction
 | 2026-11-30 | [SumOfDigit.java](daily/2026-11-30/CoreJava/src/Day4/SumOfDigit.java) | Learning core java (day 4): sum of digits |
 | 2026-11-30 | [SumOfDigits2.java](daily/2026-11-30/CoreJava/src/Day4/SumOfDigits2.java) | Learning core java (day 4): digit programs |
 | 2026-12-01 | [CountDigits.java](daily/2026-12-01/CoreJava/src/Day5/CountDigits.java) | Learning core java (day 5): count the digits of a number |
+| 2026-12-01 | [CountDigits2.java](daily/2026-12-01/CoreJava/src/Day5/CountDigits2.java) | Learning core java (day 5): count digits (count++ vs count = count++ trap) |
