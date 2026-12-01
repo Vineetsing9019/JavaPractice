@@ -140,3 +140,4 @@ Core Java practice from my course: basics, arrays, OOP (inheritance, abstraction
 | 2026-12-01 | [CountDigits.java](daily/2026-12-01/CoreJava/src/Day5/CountDigits.java) | Learning core java (day 5): count the digits of a number |
 | 2026-12-01 | [CountDigits2.java](daily/2026-12-01/CoreJava/src/Day5/CountDigits2.java) | Learning core java (day 5): count digits (count++ vs count = count++ trap) |
 | 2026-12-01 | [Palindrome.java](daily/2026-12-01/CoreJava/src/Day4/Palindrome.java) | Learning core java (day 4): palindrome number |
+| 2026-12-01 | [CountDigits2.java](daily/2026-12-01/CoreJava/src/Day5/CountDigits2.java) | Learning core java (day 5) |
