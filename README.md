@@ -146,3 +146,4 @@ Core Java practice from my course: basics, arrays, OOP (inheritance, abstraction
 | 2026-12-01 | [ReverseNumber2.java](daily/2026-12-01/CoreJava/src/Day4/ReverseNumber2.java) | Learning core java (day 4) |
 | 2026-12-01 | [ArmstrongNumber.java](daily/2026-12-01/CoreJava/src/Day5/ArmstrongNumber.java) | Learning core java (day 5): Armstrong number |
 | 2026-12-01 | [ArmstrongNumber3.java](daily/2026-12-01/CoreJava/src/Day5/ArmstrongNumber3.java) | Learning core java (day 5): Armstrong number |
+| 2026-12-01 | [ArmstrongNum2.java](daily/2026-12-01/CoreJava/src/Day5/ArmstrongNum2.java) | Learning core java (day 5): Armstrong number (370) |
