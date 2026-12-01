@@ -1,3 +1,4 @@
+﻿// Learning core java (day 5) - practice file from CoreJava, pushed 2026-12-01
 package Day5;
 
 public class CountDigits {
@@ -15,3 +16,4 @@ public class CountDigits {
 		System.out.println("Count of digits = " + count);
 	}
 }
+
