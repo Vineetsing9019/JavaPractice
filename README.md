@@ -150,3 +150,4 @@ Core Java practice from my course: basics, arrays, OOP (inheritance, abstraction
 | 2026-12-01 | [LargestDigit.java](daily/2026-12-01/CoreJava/src/Day5/LargestDigit.java) | Learning core java (day 5): largest digit |
 | 2026-12-01 | [LargestDigit2.java](daily/2026-12-01/CoreJava/src/Day5/LargestDigit2.java) | Learning core java (day 5): largest digit |
 | 2026-12-01 | [LargestNum3.java](daily/2026-12-01/CoreJava/src/Day5/LargestNum3.java) | Learning core java (day 5): largest digit |
+| 2026-12-02 | [ArmstrongNum2.java](daily/2026-12-02/CoreJava/src/Day5/ArmstrongNum2.java) | Learning core java (day 5) |
