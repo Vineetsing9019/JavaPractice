@@ -165,3 +165,4 @@ Core Java practice from my course: basics, arrays, OOP (inheritance, abstraction
 | 2026-12-09 | [CountElements.java](daily/2026-12-09/CoreJava/src/Day6/CountElements.java) | Learning core java (day 6) |
 | 2026-12-09 | [PrintNames.java](daily/2026-12-09/CoreJava/src/Day6/PrintNames.java) | Learning core java (day 6) |
 | 2026-12-09 | [ReverseArr.java](daily/2026-12-09/CoreJava/src/Day6/ReverseArr.java) | Learning core java (day 6) |
+| 2026-12-09 | [ArrayMax.java](daily/2026-12-09/CoreJava/src/Day6/ArrayMax.java) | Learning core java (day 6) |
