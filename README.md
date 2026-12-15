@@ -168,3 +168,4 @@ Core Java practice from my course: basics, arrays, OOP (inheritance, abstraction
 | 2026-12-09 | [ArrayMax.java](daily/2026-12-09/CoreJava/src/Day6/ArrayMax.java) | Learning core java (day 6) |
 | 2026-12-12 | [UserInputArr.java](daily/2026-12-12/CoreJava/src/Day7/UserInputArr.java) | Learning core java (day 7) |
 | 2026-12-12 | [LinearSearch.java](daily/2026-12-12/CoreJava/src/Day7/LinearSearch.java) | Learning core java (day 7) |
+| 2026-12-15 | [ReverseString.java](daily/2026-12-15/CoreJava/src/Day8/ReverseString.java) | Learning core java (day 8) |
