@@ -16,3 +16,7 @@ public class ReverseString2 {
 		System.out.println(rev);
 	}
 }
+
+/* Output:
+gnisteeniV
+*/
