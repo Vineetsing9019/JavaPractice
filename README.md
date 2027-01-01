@@ -173,3 +173,4 @@ Core Java practice from my course: basics, arrays, OOP (inheritance, abstraction
 | 2026-12-31 | [PalindromeString.java](daily/2026-12-31/CoreJava/src/Day9/PalindromeString.java) | Learning core java (day 9) |
 | 2026-12-31 | [ReverseString.java](daily/2026-12-31/CoreJava/src/Day9/ReverseString.java) | Learning core java (day 9) |
 | 2026-12-31 | [ReverseString3.java](daily/2026-12-31/CoreJava/src/Day9/ReverseString3.java) | Learning core java (day 9) |
+| 2027-01-01 | [ReverseString2.java](daily/2027-01-01/CoreJava/src/Day9/ReverseString2.java) | Learning core java (day 9) |
